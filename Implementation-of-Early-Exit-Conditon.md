@@ -1,6 +1,6 @@
 0526
 
-test with v = 23231 (baseball), w = 23302 (basketball) and the SAP is 22786 (ball)
+tested with v = 23231 (baseball), w = 23302 (basketball) and the SAP is 22786 (ball)
 
 **without early exit condition:**
 
